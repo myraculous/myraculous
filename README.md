@@ -1,4 +1,4 @@
-## Duunebari Vareba
+## Vareba Duunebari Gospel
 Software engineer and founder, based in Abuja, Nigeria.
 I build software for businesses operating where infrastructure cannot be assumed:
 unreliable power, low bandwidth, informal records, and customers who think in
